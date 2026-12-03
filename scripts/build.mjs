@@ -760,8 +760,8 @@ const WEBCAM_FAQ = [
 
 write("/webcam/", layout({
   path: "/webcam/",
-  title: "Take a Picture with Your Webcam Online: Voice, Clap & Timer",
-  description: "Free online webcam camera. Say “take a photo,” clap, or set a 3/5/10-second timer to snap a picture hands-free. No download or sign-up; photos stay on your device.",
+  title: "Free Online Camera: Take a Photo with Your Webcam, Hands-Free",
+  description: "Free online camera for your webcam or phone. Say “take a photo,” clap, or set a 3/5/10-second timer and it snaps the picture. No download or sign-up; photos stay on your device.",
   schema: [
     breadcrumbs([["Home", "/"], ["Online webcam camera", "/webcam/"]]),
     { "@type": "WebApplication", name: "Phone Take A Photo — Online Webcam Camera", url: abs("/webcam/"),
@@ -787,8 +787,8 @@ write("/webcam/", layout({
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Online webcam camera</nav>
       <span class="eyebrow">Free online camera · no download</span>
-      <h1>Take a picture with your webcam. <span class="quote">Hands-free.</span></h1>
-      <p class="lede">A free camera that runs in your browser. Say <b>“take a photo,”</b> clap, or set a self-timer, and your webcam snaps the picture. Works on laptops, Macs, Chromebooks and phones. Photos never leave your device.</p>
+      <h1>Free online camera: take a photo with your webcam. <span class="quote">Hands-free.</span></h1>
+      <p class="lede">A free online camera and photo taker that runs in your browser. Say <b>“take a photo,”</b> clap, or set a self-timer, and your webcam snaps the picture. Works on laptops, Macs, Chromebooks and phones. Photos never leave your device.</p>
       <div class="proof">
         <span>🗣 Voice shutter</span>
         <span>• 👏 Clap shutter</span>
