@@ -132,8 +132,7 @@ function layout({ path, title, description, body, schema = [], noindex = false, 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${url}">
-${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
+${noindex ? "" : `<link rel="canonical" href="${url}">\n`}${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <meta name="apple-itunes-app" content="app-id=6450124820, app-argument=${url}">
 <meta name="google-site-verification" content="5f_7VV2nlpu5U3FW6LOycrEs8RUU1semwJ8GsHLoACI">
 <meta name="msvalidate.01" content="0FB507E950AF018426384B7E762A85A2">
@@ -904,8 +903,8 @@ ${ctaBand("guides-hub")}`
 // Share this one URL everywhere (bios, QR codes, print, videos). Phones go straight to their store.
 write("/get/", layout({
   path: "/get/",
-  title: "Download Phone Take A Photo: Free Voice Camera App",
-  description: "Download Phone Take A Photo, the free voice-activated camera. Say “take a photo” and your phone takes the picture.",
+  title: "Download Phone Take A Photo for iPhone, Android & Mac",
+  description: "Get Phone Take A Photo, the free voice-activated camera, on the App Store (iPhone, iPad, Mac, Vision Pro) or Google Play, or scan the QR code.",
   extraHead: `<script>
 (function(){var u=navigator.userAgent,q=location.search,ios=/iPad|iPhone|iPod/.test(u)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1),and=/Android/i.test(u);
 if(/[?&]stay=1/.test(q))return;
